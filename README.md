@@ -78,6 +78,7 @@ The platforms traders use to trade their evaluation and funded accounts.
 - [MetaApi](https://metaapi.cloud/) - Cloud REST and WebSocket API for MetaTrader 4 and 5 accounts, with a copy-trading API.
 - [MetaTrader 5 Python integration](https://www.mql5.com/en/docs/python_metatrader5) - Official reference for the MetaTrader5 Python package, which exchanges data and trade requests with a running MT5 terminal.
 - [MQL5 Reference](https://www.mql5.com/en/docs) - Official documentation for MQL5, the language for MetaTrader 5 indicators, expert advisors and scripts.
+- [Tickwire](https://tickwire.io/) - Hosted REST, WebSocket and MCP API for MetaTrader 4 and 5 accounts, with idempotent orders, audit logs and a free sandbox.
 
 ### Liquidity bridges
 
@@ -209,6 +210,8 @@ Discount codes change often. Check a code's terms on the firm's own checkout bef
 - [Babypips Position Size Calculator](https://www.babypips.com/tools/position-size-calculator) - Calculator for position size from account balance, risk percentage and stop-loss distance.
 - [Forex Factory Calendar](https://www.forexfactory.com/calendar) - Forex-focused economic calendar of scheduled market-moving events, for planning around news-trading rules.
 - [Maximum drawdown on Investopedia](https://www.investopedia.com/terms/m/maximum-drawdown-mdd.asp) - Explainer of maximum drawdown and how it is calculated.
+- [Tickwire Mentor futures prop firm copy trading rules](https://mentor.tickwire.io/futures-prop-firm-copy-trading-rules) - Public evidence comparison of copy trading rules across 48 futures prop firm rulebooks, with source links and machine-readable data.
+- [Tickwire Mentor prop firm copy trading rules](https://mentor.tickwire.io/prop-firm-copy-trading-rules-comparison) - Public evidence comparison of copy trading rules across 23 MT4 and MT5 prop firm rulebooks, with source links and machine-readable data.
 
 ### Journals and analytics
 
